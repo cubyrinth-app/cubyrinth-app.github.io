@@ -18,4 +18,6 @@
   const adres = new URLSearchParams(location.search).get('lang');
   dil([adres, kayit].find(x => x === 'tr' || x === 'en') || (/^tr/i.test(navigator.language) ? 'tr' : 'en'));
   document.querySelectorAll('[data-dil]').forEach(b => b.addEventListener('click', () => { dil(b.dataset.dil); try { localStorage.setItem('dil', b.dataset.dil); } catch { /* kapali olabilir */ } }));
+  // Google Sites gibi bir sayfanin icindeyken YouTube ve GitHub cerceve icinde acilmaz: yeni sekme kullan.
+  if (window.self !== window.top) document.querySelectorAll('a[href^="http"]').forEach(a => { a.target = '_blank'; a.rel = 'noopener'; });
 })();
