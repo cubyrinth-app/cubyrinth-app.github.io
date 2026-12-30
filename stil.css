@@ -52,7 +52,7 @@ figcaption a{text-decoration:none;border-bottom:2px solid;white-space:nowrap;pad
 article{display:grid;grid-template-columns:minmax(0,400fr) minmax(0,382fr) 250px 214px;gap:32px;align-items:center;border-top:2px solid #101417;padding:14px 0;scroll-margin-top:20px}
 h3{font-size:clamp(28px,2.5vw,36px)}
 .im{position:relative;overflow:hidden;aspect-ratio:640/379;background:#17100c}
-.im img{position:absolute;left:0;width:100%;height:800%}
+.im img{position:absolute;left:0;width:100%;height:900%}
 .dg{display:flex;flex-wrap:wrap;gap:8px}article .dg{justify-content:flex-end}article .dg a{padding:10px 15px}
 .dg small{font-size:16px;flex:0 0 100%;text-align:right;color:#4a5358}
 .not{border-top:2px solid #101417;padding-top:24px;font-size:17px;max-width:none}
